@@ -1,0 +1,58 @@
+.cuadrogrande {
+    width: 160%;
+    height: 700px;
+    padding: 10px;
+    background-color: rgb(218, 218, 218);
+
+    display: grid;
+    margin: auto;
+    grid-template-columns: 1fr 1fr  1fr  1fr  1fr  1fr 1fr  1fr   1fr  ;
+    grid-template-rows: 1fr 1fr  1fr  1fr  1fr  1fr 1fr  1fr   1fr ;
+
+}
+
+
+.div1 {
+    width: 350px;
+    height: 150px;
+    border: 5px solid  rgb(218, 218, 218);
+    padding: 10px;
+    background-color: white;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+}
+
+.div2 {
+    width: 120px;
+    height: 150px;
+    border: 5px solid rgb(218, 218, 218);
+    padding: 10px;
+    background-color: white;
+    display: grid;
+
+}
+
+.div3 {
+    width: 120px;
+    height: 300px;
+    border: 5px solid  rgb(218, 218, 218);
+    padding: 10px;
+    background-color: white;
+    display: grid;
+
+    grid-template-rows: 1fr 1fr ;
+
+}
+
+.div4 {
+    width: 120px;
+    height: 300px;
+    border: 5px solid  rgb(218, 218, 218);
+    padding: 10px;
+    background-color: white;
+    display: grid;
+
+    grid-template-rows: 1fr 1fr ;
+
+}
